@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROYAL RESTAURANT | Fine Dining</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <a href="#home" class="logo">
+            ROYAL<span>.</span>
+        </a>
+
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#special">Special Dishes</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#reservation" class="header-btn">Book a Table</a>
+
+        <div class="menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <p class="subtitle">WELCOME TO ROYAL RESTAURANT</p>
+
+            <h1>
+                Experience The
+                <span>Art Of Fine Dining</span>
+            </h1>
+
+            <p class="home-description">
+                Discover unforgettable flavors, elegant atmosphere,
+                and exceptional dining experiences.
+            </p>
+
+            <div class="home-buttons">
+                <a href="#menu" class="btn">Explore Menu</a>
+                <a href="#reservation" class="btn btn-outline">Book a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+        <div class="section-title">
+            <p>OUR STORY</p>
+            <h2>About <span>Royal</span></h2>
+        </div>
+
+        <div class="about-content">
+            <div class="about-image">
+                <img src="restaurant9.jpg"
+                     alt="Elegant restaurant dining">
+            </div>
+
+            <div class="about-text">
+                <h3>A Royal Experience In Every Bite</h3>
+
+                <p>
+                    At Royal Restaurant, we believe that great food
+                    brings people together. Our chefs combine creativity,
+                    passion, and the finest ingredients to create
+                    unforgettable dishes.
+                </p>
+
+                <p>
+                    Every detail is designed to give you an exceptional
+                    dining experience, from the first welcome to the
+                    last bite.
+                </p>
+
+                <a href="#menu" class="btn">Discover More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu section" id="menu">
+        <div class="section-title">
+            <p>DISCOVER OUR MENU</p>
+            <h2>Our <span>Menu</span></h2>
+        </div>
+
+        <div class="menu-grid">
+
+            <div class="menu-card">
+                <img src="restaurant8.jpg"
+                     alt="Grilled steak">
+                <div class="menu-info">
+                    <h3>Grilled Steak</h3>
+                    <p>Premium grilled beef with special sauce.</p>
+                    <span>$28.00</span>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="restaurant7.jpg"
+                     alt="Italian pasta">
+                <div class="menu-info">
+                    <h3>Italian Pasta</h3>
+                    <p>Fresh pasta with creamy Italian sauce.</p>
+                    <span>$18.00</span>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="restaurant6.jpg"
+                     alt="Delicious pizza">
+                <div class="menu-info">
+                    <h3>Royal Pizza</h3>
+                    <p>Fresh ingredients with our special recipe.</p>
+                    <span>$20.00</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SPECIAL DISHES -->
+    <section class="special section" id="special">
+        <div class="section-title">
+            <p>CHEF'S RECOMMENDATION</p>
+            <h2>Special <span>Dishes</span></h2>
+        </div>
+
+        <div class="special-content">
+            <div class="special-image">
+                <img src="restaurant5.jpg"
+                     alt="Chef special dish">
+            </div>
+
+            <div class="special-text">
+                <p class="subtitle">SPECIAL OF THE DAY</p>
+                <h3>Royal Signature Steak</h3>
+                <p>
+                    A delicious signature dish prepared by our expert chefs
+                    using premium ingredients and a unique blend of spices.
+                </p>
+                <span class="special-price">$35.00</span>
+                <a href="#reservation" class="btn">Reserve Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery section" id="gallery">
+        <div class="section-title">
+            <p>OUR RESTAURANT</p>
+            <h2>Food <span>Gallery</span></h2>
+        </div>
+
+        <div class="gallery-grid">
+            <img src="restaurant1.jpg" alt="Restaurant interior">
+            <img src="restaurant2.jpg" alt="Restaurant table">
+            <img src="restaurant3.jpg" alt="Restaurant atmosphere">
+            <img src="restaurant4.jpg"
+     alt="Restaurant food">
+        </div>
+    </section>
+
+    <!-- RESERVATION -->
+    <section class="reservation section" id="reservation">
+        <div class="section-title">
+            <p>BOOK YOUR EXPERIENCE</p>
+            <h2>Make A <span>Reservation</span></h2>
+        </div>
+
+        <form class="reservation-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <input type="date" required>
+            <input type="time" required>
+
+            <select required>
+                <option value="">Number of Guests</option>
+                <option>1 Person</option>
+                <option>2 People</option>
+                <option>3 People</option>
+                <option>4 People</option>
+                <option>5+ People</option>
+            </select>
+
+            <textarea placeholder="Your Message"></textarea>
+
+            <button type="submit" class="btn">Book Your Table</button>
+        </form>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact">
+        <div class="section-title">
+            <p>GET IN TOUCH</p>
+            <h2>Contact <span>Us</span></h2>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-card">
+                <i class="fas fa-location-dot"></i>
+                <h3>Our Location</h3>
+                <p>Your City, Your Country</p>
+            </div>
+
+            <div class="contact-card">
+                <i class="fas fa-phone"></i>
+                <h3>Phone Number</h3>
+                <p>+201010908114</p>
+            </div>
+
+            <div class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <h3>Email Address</h3>
+                <p>bbdalslam469@gmail.com</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#home" class="logo">ROYAL<span>.</span></a>
+
+        <p>Fine Dining. Exceptional Taste. Royal Experience.</p>
+
+        <div class="social-links">
+            <a href="https://www.facebook.com/share/1KswVH7iSh/"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/abdallah_abdalslam_elbaz?bqrl=anNyMDVpcXFvNHFn"><i class="fab fa-instagram"></i></a>
+        </div>
+
+        <p class="copyright">
+            © 2026 ROYAL RESTAURANT. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
